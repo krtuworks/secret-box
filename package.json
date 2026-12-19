@@ -1,0 +1,24 @@
+{
+  "name": "@krtuworks/secret-box",
+  "version": "1.0.0",
+  "description": "AES-256-GCM sealing of a secret string for storage at rest.",
+  "license": "MIT",
+  "author": "Krtuworks LLC",
+  "main": "index.cjs",
+  "types": "index.d.cts",
+  "files": [
+    "index.cjs",
+    "index.d.cts"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krtuworks/secret-box.git"
+  },
+  "keywords": []
+}
